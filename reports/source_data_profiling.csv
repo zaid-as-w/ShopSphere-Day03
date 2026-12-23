@@ -1,0 +1,39 @@
+dataset,column,dtype_inferred,row_count,missing_count,missing_pct,unique_non_null,exact_duplicate_rows,key_duplicate_rows,business_key
+website_orders,website_order_id,string,43,0,0.0,42,1,1,website_order_id
+website_orders,customer_id,string,43,1,2.33,24,1,1,website_order_id
+website_orders,product_id,string,43,0,0.0,21,1,1,website_order_id
+website_orders,order_date,"date (DD-Mon-YYYY, DD/MM/YYYY, YYYY-MM-DD, YYYY/MM/DD)",43,0,0.0,42,1,1,website_order_id
+website_orders,quantity,integer,43,0,0.0,4,1,1,website_order_id
+website_orders,unit_price,integer,43,0,0.0,22,1,1,website_order_id
+website_orders,order_status,string,43,0,0.0,12,1,1,website_order_id
+mobile_orders,mobile_order_id,string,38,0,0.0,37,1,1,mobile_order_id
+mobile_orders,customer_mobile,string,38,1,2.63,29,1,1,mobile_order_id
+mobile_orders,item_code,string,38,0,0.0,21,1,1,mobile_order_id
+mobile_orders,purchase_date,"date (DD-Mon-YYYY, DD/MM/YYYY, YYYY-MM-DD)",38,0,0.0,37,1,1,mobile_order_id
+mobile_orders,item_quantity,integer,38,0,0.0,3,1,1,mobile_order_id
+mobile_orders,selling_price,integer,38,0,0.0,21,1,1,mobile_order_id
+mobile_orders,status,string,38,0,0.0,13,1,1,mobile_order_id
+customers,customer_id,string,25,0,0.0,24,1,1,customer_id
+customers,customer_name,string,25,0,0.0,23,1,1,customer_id
+customers,email,string,25,2,8.0,22,1,1,customer_id
+customers,mobile_number,string,25,0,0.0,24,1,1,customer_id
+customers,city,string,25,1,4.0,11,1,1,customer_id
+customers,registration_date,"date (DD-Mon-YYYY, DD/MM/YYYY, YYYY-MM-DD)",25,0,0.0,24,1,1,customer_id
+products,product_id,string,21,0,0.0,20,1,1,product_id
+products,product_name,string,21,0,0.0,20,1,1,product_id
+products,category,string,21,0,0.0,6,1,1,product_id
+products,brand,string,21,0,0.0,17,1,1,product_id
+products,unit_price,integer,21,0,0.0,20,1,1,product_id
+products,stock_quantity,integer,21,0,0.0,18,1,1,product_id
+payments,payment_id,string,79,0,0.0,78,1,1,payment_id
+payments,order_reference,string,79,0,0.0,78,1,1,payment_id
+payments,payment_date,"date (DD/MM/YYYY, YYYY-MM-DD)",79,0,0.0,76,1,1,payment_id
+payments,payment_method,string,79,0,0.0,7,1,1,payment_id
+payments,payment_amount,integer,79,0,0.0,38,1,1,payment_id
+payments,payment_status,string,79,0,0.0,6,1,1,payment_id
+deliveries,delivery_id,string,68,0,0.0,67,1,1,delivery_id
+deliveries,order_reference,string,68,0,0.0,67,1,1,delivery_id
+deliveries,courier_partner,string,68,0,0.0,6,1,1,delivery_id
+deliveries,dispatch_date,"date (DD/MM/YYYY, YYYY-MM-DD)",68,2,2.94,63,1,1,delivery_id
+deliveries,delivery_date,"date (DD/MM/YYYY, YYYY-MM-DD)",68,8,11.76,58,1,1,delivery_id
+deliveries,delivery_status,string,68,0,0.0,6,1,1,delivery_id
