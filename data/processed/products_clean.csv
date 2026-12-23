@@ -1,0 +1,21 @@
+product_id,product_name,category,brand,unit_price,stock_quantity
+PROD101,Wireless Bluetooth Headphones,Electronics,SoundMax,2500.0,6
+PROD102,Smart Fitness Watch,Electronics,PulseFit,4200.0,5
+PROD103,USB-C Fast Charger 65W,Electronics,VoltCore,1499.0,35
+PROD104,Portable Bluetooth Speaker,Electronics,BoomBeat,3200.0,4
+PROD105,Mechanical Gaming Keyboard,Electronics,KeyForge,5400.0,18
+PROD106,Cotton Casual Shirt,Apparel,UrbanThread,1299.0,42
+PROD107,Slim Fit Denim Jeans,Apparel,DenimWorks,1999.0,30
+PROD108,Activewear Running Jacket,Apparel,StridePro,2800.0,7
+PROD109,Graphic Printed T-Shirt,Apparel,UrbanThread,699.0,60
+PROD110,Running Sports Shoes,Footwear,StridePro,3500.0,5
+PROD111,Leather Formal Loafers,Footwear,ClassiStep,4100.0,14
+PROD112,Memory Foam Flip Flops,Footwear,EasyWalk,799.0,50
+PROD113,Stainless Steel Insulated Flask,Home & Kitchen,HydroKeep,899.0,45
+PROD114,Ceramic Coffee Mug Set,Home & Kitchen,HomeCraft,1199.0,22
+PROD115,Electric Kettle 1.5L,Home & Kitchen,BrewTech,1650.0,6
+PROD116,Non-Stick Cookware Pan,Home & Kitchen,ChefLine,2200.0,16
+PROD117,Vitamin C Facial Serum,Beauty,GlowLab,950.0,38
+PROD118,Sunscreen SPF 50 Gel,Beauty,GlowLab,650.0,55
+PROD119,Laptop Travel Backpack,Accessories,GearPack,2100.0,8
+PROD120,Polarized UV Sunglasses,Accessories,RayEdge,1599.0,28
