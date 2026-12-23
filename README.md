@@ -1,36 +1,38 @@
-# Member 2 — Source Data Discovery & Data Profiling
+# Member 3 — Data Mapping, Cleaning & Transformation
 
-- **Role:** Data Discovery & Profiling Engineer
-- **GitHub Branch:** `feature/data-profiling`
+- **Role:** Data Mapping & Cleaning Engineer
+- **GitHub Branch:** `feature/data-cleaning-mapping`
 - **Repository:** `https://github.com/zaid-as-w/ShopSphere-Day03`
 
 ## Responsibilities
-1. Provide 6 realistic synthetic CSV datasets in `data/source/` with intentional data quality complications.
-2. Load and profile all six datasets (record counts, columns, data types, missing values, duplicates).
-3. Compare Website vs Mobile order schemas and identify common business keys.
-4. Generate `reports/source_data_profiling.csv` and `reports/source_data_profiling.txt`.
+1. Map `website_order_id` and `mobile_order_id` to unified `order_id` (`ORD-WEB-*`, `ORD-MOB-*`).
+2. Map `product_id` and `item_code` (`ITEM501` -> `PROD101`) via `mapping/product_mapping.csv`.
+3. Match customers across platforms by ID, standardized 10-digit mobile, or email (never name alone).
+4. Standardize dates (`YYYY-MM-DD`), mobile numbers, order/payment/delivery statuses, and numeric fields.
+5. Remove duplicates, flag missing/invalid references, fix negative prices, validate payments vs calculated order amounts.
+6. Generate `data/processed/unified_orders.csv` (retaining `source_system`) and `reports/data_quality_report.csv`.
 
 ## Owned Files & Exact Destination Paths
-- `data/source/website_orders.csv`
-- `data/source/mobile_orders.csv`
-- `data/source/customers.csv`
-- `data/source/products.csv`
-- `data/source/payments.csv`
-- `data/source/deliveries.csv`
-- `profiling/profile_data.py`
-- `profiling/generate_profile_report.py`
-- `reports/source_data_profiling.csv`
-- `reports/source_data_profiling.txt`
-- `member_contributions/member2/README.md`
+- `mapping/data_mapping.py`
+- `mapping/product_mapping.csv`
+- `mapping/customer_mapping.py`
+- `cleaning/clean_data.py`
+- `cleaning/transform_data.py`
+- `data/processed/unified_orders.csv`
+- `data/processed/customers_clean.csv`
+- `data/processed/products_clean.csv`
+- `data/processed/payments_clean.csv`
+- `data/processed/deliveries_clean.csv`
+- `reports/data_quality_report.csv`
+- `member_contributions/member3/README.md`
 
 ## Installation, Execution & Testing
 ```bash
 pip install -r requirements.txt
-python profiling/profile_data.py
-# Or explicitly:
-python profiling/generate_profile_report.py
+python cleaning/clean_data.py
+python cleaning/transform_data.py
+python -m unittest tests/test_acceptance.py -k "customer_matching or product_mapping"
 ```
-Verify outputs exist at `reports/source_data_profiling.csv` and `reports/source_data_profiling.txt` (6 datasets, 274 raw records).
 
 ## Integration Instructions (Git + Pull Request)
 ```bash
@@ -38,10 +40,10 @@ git clone https://github.com/zaid-as-w/ShopSphere-Day03.git
 cd ShopSphere-Day03
 git checkout main
 git pull origin main
-git checkout -b feature/data-profiling
+git checkout -b feature/data-cleaning-mapping
 # Copy all files from this ZIP into the cloned repository root (preserving folders)
 git add .
-git commit -m "feat: add source datasets and data profiling module"
-git push -u origin feature/data-profiling
+git commit -m "feat: add data mapping, cleaning and unified orders pipeline"
+git push -u origin feature/data-cleaning-mapping
 ```
-> **Note:** Pushing a branch does **not** automatically create a Pull Request. Open `https://github.com/zaid-as-w/ShopSphere-Day03`, click **Compare & pull request** (`base: main` <- `compare: feature/data-profiling`), submit the PR, and wait for Member 1 to review and merge.
+> **Note:** Pushing a branch does **not** automatically create a Pull Request. Open `https://github.com/zaid-as-w/ShopSphere-Day03`, click **Compare & pull request** (`base: main` <- `compare: feature/data-cleaning-mapping`), submit the PR, and wait for Member 1 to review and merge.

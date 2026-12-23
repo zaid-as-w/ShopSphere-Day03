@@ -1,0 +1,19 @@
+dataset,issue_type,affected_records,action_taken
+customers,Duplicate customer_id rows,1,Removed duplicates keeping first
+customers,Missing emails,2,Retained as blank for optional contact
+customers,Missing cities,1,Imputed with 'Unknown'
+products,Duplicate product_id rows,1,Removed duplicates keeping first
+website_orders,Duplicate order rows,1,Removed duplicates by website_order_id
+website_orders,Missing/unmatched customer references,1,Flagged as MISSING_CUSTOMER (NULL FK)
+website_orders,Invalid product references,1,Flagged as INVALID_PRODUCT (NULL FK)
+website_orders,Negative/invalid prices corrected,1,Converted to absolute numeric value & flagged
+mobile_orders,Duplicate order rows,1,Removed duplicates by mobile_order_id
+mobile_orders,Missing/unmatched customer mobile references,2,Flagged as MISSING_CUSTOMER (NULL FK)
+mobile_orders,Invalid item_code references,1,Flagged as INVALID_PRODUCT (NULL FK)
+mobile_orders,Negative/invalid prices corrected,0,Converted to absolute numeric value & flagged
+payments,Duplicate payment_id rows,1,Removed duplicates by payment_id
+payments,Orphan payments without matching order,2,Retained with NULL order_id for reconciliation
+payments,Payment vs calculated order amount mismatches,3,Flagged for reconciliation engine
+deliveries,Duplicate delivery_id rows,1,Removed duplicates by delivery_id
+unified_orders,Orders without payment records,3,Flagged for reconciliation engine
+unified_orders,Orders without delivery records,12,Flagged for reconciliation engine
