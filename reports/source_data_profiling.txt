@@ -1,0 +1,68 @@
+==============================================================================
+SHOPSPHERE - SOURCE DATA PROFILING REPORT (STAGE 01)
+==============================================================================
+
+Total Source Datasets : 6
+Total Raw Records     : 274
+
+1. DATASET OVERVIEW
+------------------------------------------------------------------------------
+Dataset              Rows   Cols   Missing   Dupes  Business Key
+------------------------------------------------------------------------------
+website_orders         43      7         1       1  website_order_id
+mobile_orders          38      7         1       1  mobile_order_id
+customers              25      6         3       1  customer_id
+products               21      6         0       1  product_id
+payments               79      6         0       1  payment_id
+deliveries             68      6        10       1  delivery_id
+
+2. DETECTED DATA ANOMALIES BY DATASET
+------------------------------------------------------------------------------
+[website_orders]
+  - Mixed date formats in 'order_date': DD-Mon-YYYY, DD/MM/YYYY, YYYY-MM-DD, YYYY/MM/DD
+  - Negative value(s) in 'unit_price': 1 row(s)
+  - Exact duplicate rows detected: 1
+
+[mobile_orders]
+  - Mixed date formats in 'purchase_date': DD-Mon-YYYY, DD/MM/YYYY, YYYY-MM-DD
+  - Exact duplicate rows detected: 1
+
+[customers]
+  - Mixed date formats in 'registration_date': DD-Mon-YYYY, DD/MM/YYYY, YYYY-MM-DD
+  - Exact duplicate rows detected: 1
+
+[products]
+  - Exact duplicate rows detected: 1
+
+[payments]
+  - Mixed date formats in 'payment_date': DD/MM/YYYY, YYYY-MM-DD
+  - Exact duplicate rows detected: 1
+
+[deliveries]
+  - Mixed date formats in 'dispatch_date': DD/MM/YYYY, YYYY-MM-DD
+  - Mixed date formats in 'delivery_date': DD/MM/YYYY, YYYY-MM-DD
+  - Exact duplicate rows detected: 1
+
+3. WEBSITE vs MOBILE ORDER STRUCTURE COMPARISON
+------------------------------------------------------------------------------
+Concept              Website Col          Mobile Col           Integration Rule
+------------------------------------------------------------------------------
+Order Identifier     website_order_id     mobile_order_id      Unify into order_id (ORD-WEB-xxxx / ORD-MOB-xxxx)
+Customer Reference   customer_id          customer_mobile      Standardize mobile & match to Customers.customer_id
+Product Reference    product_id           item_code            Map ITEM5xx -> PROD1xx via product_mapping.csv
+Order Date           order_date           purchase_date        Parse mixed formats into ISO YYYY-MM-DD
+Quantity             quantity             item_quantity        Cast to positive integer
+Unit Price           unit_price           selling_price        Cast to numeric float >= 0; fix negative prices
+Order Status         order_status         status               Standardize to uppercase canonical enum
+
+4. CROSS-DATASET REFERENCE CHECKS
+------------------------------------------------------------------------------
+Missing Website customer_id refs : 1
+Unknown Website customer_id refs : 0
+Unknown Website product_id refs  : 1
+Orphan Payment order references  : MOB8888, WEB9999
+Orphan Delivery order references : None
+Orders without payment records   : MOB2019, WEB1022, WEB1035
+Orders without delivery records  : MOB2019, MOB2021, MOB2022, MOB2024, MOB2027, WEB1015, WEB1018, WEB1022, WEB1024, WEB1035, WEB1036, WEB1042
+
+==============================================================================

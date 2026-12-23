@@ -1,0 +1,26 @@
+customer_id,customer_name,email,mobile_number,city,registration_date
+CUST001,Aarav Sharma,aarav.sharma@email.com,+91-9876500001,Bengaluru,2025-01-12
+CUST002,Diya Patel,diya.patel@email.com,98765 00002,Mumbai,15/02/2025
+CUST003,Rohan Verma,rohan.verma@email.com,09876500003,Delhi,2025-03-04
+CUST004,Ananya Iyer,ananya.iyer@email.com,919876500004,Chennai,18-Apr-2025
+CUST005,Kabir Mehta,kabir.mehta@email.com,9876500005,Hyderabad,2025-05-09
+CUST005,Kabir Mehta,kabir.mehta@email.com,9876500005,Hyderabad,2025-05-09
+CUST006,Priya Nair,priya.nair.blr@email.com,9876500006,Bengaluru,2025-06-11
+CUST007,Vikram Rao,vikram.rao@email.com,+91 9876500007,Pune,22/06/2025
+CUST008,Sneha Reddy,sneha.reddy@email.com,9876500008,Hyderabad,2025-07-03
+CUST009,Arjun Singh,,9876500009,Jaipur,2025-07-19
+CUST010,Meera Joshi,meera.joshi@email.com,9876500010,Mumbai,2025-08-05
+CUST011,Siddharth Kulkarni,sid.kulkarni@email.com,09876500011,Pune,14/08/2025
+CUST012,Kavya Menon,kavya.menon@email.com,9876500012,Kochi,2025-09-01
+CUST013,Rahul Gupta,rahul.gupta@email.com,+91-9876500013,Delhi,10-Sep-2025
+CUST014,Neha Deshmukh,neha.deshmukh@email.com,9876500014,,2025-10-02
+CUST015,Aditya Bose,aditya.bose@email.com,9876500015,Kolkata,2025-10-18
+CUST016,Ishita Chatterjee,ishita.c@email.com,9876500016,Kolkata,2025-11-04
+CUST017,Karan Malhotra,karan.m@email.com,98765 00017,Delhi,12/11/2025
+CUST018,Pooja Agarwal,pooja.a@email.com,9876500018,Ahmedabad,2025-12-01
+CUST019,Priya Nair,priya.nair.chn@email.com,9876500019,Chennai,2026-01-08
+CUST020,Nikhil Joshi,,9876500020,Ahmedabad,2026-02-14
+CUST021,Tanvi Kapoor,tanvi.kapoor@email.com,+91-9876500021,Mumbai,2026-03-03
+CUST022,Harshvardhan Rao,harsh.rao@email.com,9876500022,Bengaluru,25/03/2026
+CUST023,Ritu Bansal,ritu.bansal@email.com,9876500023,Jaipur,2026-04-10
+CUST024,Devansh Mishra,devansh.m@email.com,9876500024,Lucknow,2026-05-02
