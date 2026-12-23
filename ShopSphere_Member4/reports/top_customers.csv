@@ -1,0 +1,11 @@
+customer_id,customer_name,city,order_count,total_purchase_value
+CUST001,Aarav Sharma,Bengaluru,6,24500.0
+CUST003,Rohan Verma,Delhi,5,20798.0
+CUST010,Meera Joshi,Mumbai,4,16100.0
+CUST021,Tanvi Kapoor,Mumbai,4,15250.0
+CUST008,Sneha Reddy,Hyderabad,4,14750.0
+CUST004,Ananya Iyer,Chennai,5,13900.0
+CUST013,Rahul Gupta,Delhi,4,13847.0
+CUST002,Diya Patel,Mumbai,5,13800.0
+CUST018,Pooja Agarwal,Ahmedabad,3,10700.0
+CUST006,Priya Nair,Bengaluru,3,10497.0

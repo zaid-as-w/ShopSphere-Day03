@@ -1,0 +1,11 @@
+product_id,product_name,category,units_sold,total_revenue
+PROD110,Running Sports Shoes,Footwear,9,31500.0
+PROD101,Wireless Bluetooth Headphones,Electronics,12,30000.0
+PROD102,Smart Fitness Watch,Electronics,6,25200.0
+PROD108,Activewear Running Jacket,Apparel,7,19600.0
+PROD104,Portable Bluetooth Speaker,Electronics,6,19200.0
+PROD119,Laptop Travel Backpack,Accessories,8,16800.0
+PROD115,Electric Kettle 1.5L,Home & Kitchen,9,14850.0
+PROD105,Mechanical Gaming Keyboard,Electronics,2,10800.0
+PROD103,USB-C Fast Charger 65W,Electronics,6,8994.0
+PROD111,Leather Formal Loafers,Footwear,2,8200.0

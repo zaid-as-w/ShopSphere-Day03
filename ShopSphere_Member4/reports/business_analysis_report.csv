@@ -1,0 +1,203 @@
+report_section,row_number,record_summary
+01_total_website_orders,1,source_system=WEBSITE | total_orders=42 | total_order_value=142577.0
+02_total_mobile_orders,1,source_system=MOBILE | total_orders=37 | total_order_value=115734.0
+03_total_sales,1,total_orders=79.0 | gross_order_value=258311.0 | total_sales=243011.0
+04_sales_by_category,1,category=Electronics | order_count=24 | units_sold=32 | category_sales=94194.0
+04_sales_by_category,2,category=Footwear | order_count=11 | units_sold=16 | category_sales=43695.0
+04_sales_by_category,3,category=Apparel | order_count=13 | units_sold=24 | category_sales=40283.0
+04_sales_by_category,4,category=Home & Kitchen | order_count=13 | units_sold=21 | category_sales=30741.0
+04_sales_by_category,5,category=Accessories | order_count=7 | units_sold=10 | category_sales=19998.0
+04_sales_by_category,6,category=Beauty | order_count=5 | units_sold=14 | category_sales=11200.0
+05_top_10_products,1,product_id=PROD110 | product_name=Running Sports Shoes | category=Footwear | units_sold=9 | total_revenue=31500.0
+05_top_10_products,2,product_id=PROD101 | product_name=Wireless Bluetooth Headphones | category=Electronics | units_sold=12 | total_revenue=30000.0
+05_top_10_products,3,product_id=PROD102 | product_name=Smart Fitness Watch | category=Electronics | units_sold=6 | total_revenue=25200.0
+05_top_10_products,4,product_id=PROD108 | product_name=Activewear Running Jacket | category=Apparel | units_sold=7 | total_revenue=19600.0
+05_top_10_products,5,product_id=PROD104 | product_name=Portable Bluetooth Speaker | category=Electronics | units_sold=6 | total_revenue=19200.0
+05_top_10_products,6,product_id=PROD119 | product_name=Laptop Travel Backpack | category=Accessories | units_sold=8 | total_revenue=16800.0
+05_top_10_products,7,product_id=PROD115 | product_name=Electric Kettle 1.5L | category=Home & Kitchen | units_sold=9 | total_revenue=14850.0
+05_top_10_products,8,product_id=PROD105 | product_name=Mechanical Gaming Keyboard | category=Electronics | units_sold=2 | total_revenue=10800.0
+05_top_10_products,9,product_id=PROD103 | product_name=USB-C Fast Charger 65W | category=Electronics | units_sold=6 | total_revenue=8994.0
+05_top_10_products,10,product_id=PROD111 | product_name=Leather Formal Loafers | category=Footwear | units_sold=2 | total_revenue=8200.0
+06_top_10_customers,1,customer_id=CUST001 | customer_name=Aarav Sharma | city=Bengaluru | order_count=6 | total_purchase_value=24500.0
+06_top_10_customers,2,customer_id=CUST003 | customer_name=Rohan Verma | city=Delhi | order_count=5 | total_purchase_value=20798.0
+06_top_10_customers,3,customer_id=CUST010 | customer_name=Meera Joshi | city=Mumbai | order_count=4 | total_purchase_value=16100.0
+06_top_10_customers,4,customer_id=CUST021 | customer_name=Tanvi Kapoor | city=Mumbai | order_count=4 | total_purchase_value=15250.0
+06_top_10_customers,5,customer_id=CUST008 | customer_name=Sneha Reddy | city=Hyderabad | order_count=4 | total_purchase_value=14750.0
+06_top_10_customers,6,customer_id=CUST004 | customer_name=Ananya Iyer | city=Chennai | order_count=5 | total_purchase_value=13900.0
+06_top_10_customers,7,customer_id=CUST013 | customer_name=Rahul Gupta | city=Delhi | order_count=4 | total_purchase_value=13847.0
+06_top_10_customers,8,customer_id=CUST002 | customer_name=Diya Patel | city=Mumbai | order_count=5 | total_purchase_value=13800.0
+06_top_10_customers,9,customer_id=CUST018 | customer_name=Pooja Agarwal | city=Ahmedabad | order_count=3 | total_purchase_value=10700.0
+06_top_10_customers,10,customer_id=CUST006 | customer_name=Priya Nair | city=Bengaluru | order_count=3 | total_purchase_value=10497.0
+07_daily_revenue,1,order_date=2026-06-05 | order_count=1 | daily_revenue=2500.0
+07_daily_revenue,2,order_date=2026-06-07 | order_count=1 | daily_revenue=4200.0
+07_daily_revenue,3,order_date=2026-06-08 | order_count=1 | daily_revenue=2500.0
+07_daily_revenue,4,order_date=2026-06-12 | order_count=1 | daily_revenue=2598.0
+07_daily_revenue,5,order_date=2026-06-14 | order_count=1 | daily_revenue=3200.0
+07_daily_revenue,6,order_date=2026-06-18 | order_count=1 | daily_revenue=3500.0
+07_daily_revenue,7,order_date=2026-06-20 | order_count=1 | daily_revenue=3500.0
+07_daily_revenue,8,order_date=2026-06-25 | order_count=1 | daily_revenue=3200.0
+07_daily_revenue,9,order_date=2026-06-29 | order_count=1 | daily_revenue=4200.0
+07_daily_revenue,10,order_date=2026-07-02 | order_count=1 | daily_revenue=2697.0
+07_daily_revenue,11,order_date=2026-07-04 | order_count=1 | daily_revenue=1798.0
+07_daily_revenue,12,order_date=2026-07-05 | order_count=1 | daily_revenue=5400.0
+07_daily_revenue,13,order_date=2026-07-10 | order_count=1 | daily_revenue=2800.0
+07_daily_revenue,14,order_date=2026-07-11 | order_count=1 | daily_revenue=3300.0
+07_daily_revenue,15,order_date=2026-07-16 | order_count=1 | daily_revenue=1650.0
+07_daily_revenue,16,order_date=2026-07-19 | order_count=1 | daily_revenue=3998.0
+07_daily_revenue,17,order_date=2026-07-24 | order_count=1 | daily_revenue=5000.0
+07_daily_revenue,18,order_date=2026-07-28 | order_count=1 | daily_revenue=4200.0
+07_daily_revenue,19,order_date=2026-08-03 | order_count=1 | daily_revenue=4200.0
+07_daily_revenue,20,order_date=2026-08-05 | order_count=1 | daily_revenue=1900.0
+07_daily_revenue,21,order_date=2026-08-09 | order_count=1 | daily_revenue=2800.0
+07_daily_revenue,22,order_date=2026-08-12 | order_count=1 | daily_revenue=3897.0
+07_daily_revenue,23,order_date=2026-08-14 | order_count=1 | daily_revenue=2850.0
+07_daily_revenue,24,order_date=2026-08-19 | order_count=1 | daily_revenue=2998.0
+07_daily_revenue,25,order_date=2026-08-21 | order_count=1 | daily_revenue=4100.0
+07_daily_revenue,26,order_date=2026-08-26 | order_count=1 | daily_revenue=7000.0
+07_daily_revenue,27,order_date=2026-09-01 | order_count=1 | daily_revenue=1950.0
+07_daily_revenue,28,order_date=2026-09-02 | order_count=1 | daily_revenue=2998.0
+07_daily_revenue,29,order_date=2026-09-08 | order_count=1 | daily_revenue=2398.0
+07_daily_revenue,30,order_date=2026-09-09 | order_count=1 | daily_revenue=4100.0
+07_daily_revenue,31,order_date=2026-09-14 | order_count=1 | daily_revenue=3200.0
+07_daily_revenue,32,order_date=2026-09-16 | order_count=1 | daily_revenue=5000.0
+07_daily_revenue,33,order_date=2026-09-20 | order_count=1 | daily_revenue=2796.0
+07_daily_revenue,34,order_date=2026-09-22 | order_count=1 | daily_revenue=2398.0
+07_daily_revenue,35,order_date=2026-09-27 | order_count=1 | daily_revenue=2200.0
+07_daily_revenue,36,order_date=2026-09-29 | order_count=1 | daily_revenue=2097.0
+07_daily_revenue,37,order_date=2026-10-03 | order_count=1 | daily_revenue=7000.0
+07_daily_revenue,38,order_date=2026-10-04 | order_count=1 | daily_revenue=3200.0
+07_daily_revenue,39,order_date=2026-10-08 | order_count=1 | daily_revenue=1599.0
+07_daily_revenue,40,order_date=2026-10-10 | order_count=1 | daily_revenue=1599.0
+07_daily_revenue,41,order_date=2026-10-12 | order_count=1 | daily_revenue=1299.0
+07_daily_revenue,42,order_date=2026-10-15 | order_count=1 | daily_revenue=1999.0
+07_daily_revenue,43,order_date=2026-10-17 | order_count=1 | daily_revenue=1800.0
+07_daily_revenue,44,order_date=2026-10-20 | order_count=1 | daily_revenue=1598.0
+07_daily_revenue,45,order_date=2026-10-24 | order_count=1 | daily_revenue=1100.0
+07_daily_revenue,46,order_date=2026-10-26 | order_count=1 | daily_revenue=2397.0
+07_daily_revenue,47,order_date=2026-10-29 | order_count=1 | daily_revenue=4200.0
+07_daily_revenue,48,order_date=2026-11-02 | order_count=1 | daily_revenue=5400.0
+07_daily_revenue,49,order_date=2026-11-06 | order_count=1 | daily_revenue=3300.0
+07_daily_revenue,50,order_date=2026-11-09 | order_count=1 | daily_revenue=2200.0
+07_daily_revenue,51,order_date=2026-11-11 | order_count=1 | daily_revenue=2600.0
+07_daily_revenue,52,order_date=2026-11-14 | order_count=1 | daily_revenue=2100.0
+07_daily_revenue,53,order_date=2026-11-16 | order_count=1 | daily_revenue=4200.0
+07_daily_revenue,54,order_date=2026-11-19 | order_count=1 | daily_revenue=3300.0
+07_daily_revenue,55,order_date=2026-11-21 | order_count=1 | daily_revenue=5600.0
+07_daily_revenue,56,order_date=2026-11-23 | order_count=1 | daily_revenue=2800.0
+07_daily_revenue,57,order_date=2026-11-25 | order_count=1 | daily_revenue=2100.0
+07_daily_revenue,58,order_date=2026-11-27 | order_count=1 | daily_revenue=2500.0
+07_daily_revenue,59,order_date=2026-11-29 | order_count=1 | daily_revenue=6400.0
+07_daily_revenue,60,order_date=2026-12-03 | order_count=1 | daily_revenue=5000.0
+07_daily_revenue,61,order_date=2026-12-05 | order_count=1 | daily_revenue=3500.0
+07_daily_revenue,62,order_date=2026-12-06 | order_count=1 | daily_revenue=1999.0
+07_daily_revenue,63,order_date=2026-12-08 | order_count=1 | daily_revenue=1900.0
+07_daily_revenue,64,order_date=2026-12-09 | order_count=1 | daily_revenue=3500.0
+07_daily_revenue,65,order_date=2026-12-11 | order_count=1 | daily_revenue=4200.0
+07_daily_revenue,66,order_date=2026-12-12 | order_count=1 | daily_revenue=2998.0
+07_daily_revenue,67,order_date=2026-12-14 | order_count=1 | daily_revenue=5600.0
+07_daily_revenue,68,order_date=2026-12-15 | order_count=1 | daily_revenue=2200.0
+07_daily_revenue,69,order_date=2026-12-17 | order_count=1 | daily_revenue=1650.0
+07_daily_revenue,70,order_date=2026-12-18 | order_count=1 | daily_revenue=2500.0
+07_daily_revenue,71,order_date=2026-12-19 | order_count=1 | daily_revenue=3500.0
+07_daily_revenue,72,order_date=2026-12-20 | order_count=1 | daily_revenue=4200.0
+07_daily_revenue,73,order_date=2026-12-21 | order_count=2 | daily_revenue=9200.0
+07_daily_revenue,74,order_date=2026-12-22 | order_count=1 | daily_revenue=1650.0
+08_monthly_revenue,1,order_month=2026-06 | order_count=9 | website_revenue=15998.0 | mobile_revenue=13400.0 | monthly_revenue=29398.0
+08_monthly_revenue,2,order_month=2026-07 | order_count=9 | website_revenue=20395.0 | mobile_revenue=10448.0 | monthly_revenue=30843.0
+08_monthly_revenue,3,order_month=2026-08 | order_count=8 | website_revenue=13950.0 | mobile_revenue=15795.0 | monthly_revenue=29745.0
+08_monthly_revenue,4,order_month=2026-09 | order_count=10 | website_revenue=13592.0 | mobile_revenue=15545.0 | monthly_revenue=29137.0
+08_monthly_revenue,5,order_month=2026-10 | order_count=11 | website_revenue=14095.0 | mobile_revenue=13696.0 | monthly_revenue=27791.0
+08_monthly_revenue,6,order_month=2026-11 | order_count=12 | website_revenue=29600.0 | mobile_revenue=12900.0 | monthly_revenue=42500.0
+08_monthly_revenue,7,order_month=2026-12 | order_count=16 | website_revenue=28247.0 | mobile_revenue=25350.0 | monthly_revenue=53597.0
+09_payment_method_summary,1,payment_method=UPI | transaction_count=34 | successful_count=32 | failed_count=2 | successful_amount=99827.0
+09_payment_method_summary,2,payment_method=CREDIT_CARD | transaction_count=20 | successful_count=19 | failed_count=0 | successful_amount=85699.0
+09_payment_method_summary,3,payment_method=DEBIT_CARD | transaction_count=9 | successful_count=6 | failed_count=1 | successful_amount=17898.0
+09_payment_method_summary,4,payment_method=NET_BANKING | transaction_count=6 | successful_count=4 | failed_count=0 | successful_amount=13900.0
+09_payment_method_summary,5,payment_method=WALLET | transaction_count=7 | successful_count=5 | failed_count=1 | successful_amount=12548.0
+09_payment_method_summary,6,payment_method=COD | transaction_count=2 | successful_count=2 | failed_count=0 | successful_amount=4947.0
+10_failed_payments,1,payment_id=PAY3042 | order_reference=WEB1042 | order_id=ORD-WEB-WEB1042 | payment_date=2026-12-22 | payment_method=WALLET | payment_amount=1650.0 | payment_status=FAILED
+10_failed_payments,2,payment_id=PAY3072 | order_reference=MOB2022 | order_id=ORD-MOB-MOB2022 | payment_date=2026-10-24 | payment_method=UPI | payment_amount=1100.0 | payment_status=FAILED
+10_failed_payments,3,payment_id=PAY3071 | order_reference=MOB2021 | order_id=ORD-MOB-MOB2021 | payment_date=2026-10-20 | payment_method=DEBIT_CARD | payment_amount=1598.0 | payment_status=FAILED
+10_failed_payments,4,payment_id=PAY3024 | order_reference=WEB1024 | order_id=ORD-WEB-WEB1024 | payment_date=2026-10-17 | payment_method=UPI | payment_amount=1800.0 | payment_status=FAILED
+11_cancelled_orders,1,order_id=ORD-MOB-MOB2030 | source_system=MOBILE | customer_id=CUST006 | order_date=2026-12-01 | total_amount=3200.0 | order_status=CANCELLED
+11_cancelled_orders,2,order_id=ORD-MOB-MOB2024 | source_system=MOBILE | customer_id=CUST007 | order_date=2026-11-05 | total_amount=5400.0 | order_status=CANCELLED
+11_cancelled_orders,3,order_id=ORD-WEB-WEB1025 | source_system=WEBSITE | customer_id=CUST008 | order_date=2026-10-22 | total_amount=2500.0 | order_status=CANCELLED
+11_cancelled_orders,4,order_id=ORD-WEB-WEB1015 | source_system=WEBSITE | customer_id=CUST014 | order_date=2026-08-28 | total_amount=4200.0 | order_status=CANCELLED
+12_orders_pending_delivery,1,order_id=ORD-WEB-WEB1014 | source_system=WEBSITE | order_date=2026-08-21 | order_status=SHIPPED | delivery_status=IN_TRANSIT | total_amount=4100.0
+12_orders_pending_delivery,2,order_id=ORD-MOB-MOB2014 | source_system=MOBILE | order_date=2026-09-09 | order_status=SHIPPED | delivery_status=IN_TRANSIT | total_amount=4100.0
+12_orders_pending_delivery,3,order_id=ORD-WEB-WEB1018 | source_system=WEBSITE | order_date=2026-09-14 | order_status=CONFIRMED | delivery_status=NO_RECORD | total_amount=3200.0
+12_orders_pending_delivery,4,order_id=ORD-WEB-WEB1022 | source_system=WEBSITE | order_date=2026-10-08 | order_status=PLACED | delivery_status=NO_RECORD | total_amount=1599.0
+12_orders_pending_delivery,5,order_id=ORD-MOB-MOB2019 | source_system=MOBILE | order_date=2026-10-10 | order_status=PLACED | delivery_status=NO_RECORD | total_amount=1599.0
+12_orders_pending_delivery,6,order_id=ORD-WEB-WEB1024 | source_system=WEBSITE | order_date=2026-10-17 | order_status=PLACED | delivery_status=NO_RECORD | total_amount=1800.0
+12_orders_pending_delivery,7,order_id=ORD-MOB-MOB2021 | source_system=MOBILE | order_date=2026-10-20 | order_status=CONFIRMED | delivery_status=NO_RECORD | total_amount=1598.0
+12_orders_pending_delivery,8,order_id=ORD-MOB-MOB2022 | source_system=MOBILE | order_date=2026-10-24 | order_status=PLACED | delivery_status=NO_RECORD | total_amount=1100.0
+12_orders_pending_delivery,9,order_id=ORD-MOB-MOB2027 | source_system=MOBILE | order_date=2026-11-19 | order_status=CONFIRMED | delivery_status=NO_RECORD | total_amount=3300.0
+12_orders_pending_delivery,10,order_id=ORD-WEB-WEB1032 | source_system=WEBSITE | order_date=2026-11-25 | order_status=SHIPPED | delivery_status=DISPATCHED | total_amount=2100.0
+12_orders_pending_delivery,11,order_id=ORD-WEB-WEB1035 | source_system=WEBSITE | order_date=2026-12-06 | order_status=PLACED | delivery_status=NO_RECORD | total_amount=1999.0
+12_orders_pending_delivery,12,order_id=ORD-WEB-WEB1036 | source_system=WEBSITE | order_date=2026-12-09 | order_status=CONFIRMED | delivery_status=NO_RECORD | total_amount=3500.0
+12_orders_pending_delivery,13,order_id=ORD-MOB-MOB2034 | source_system=MOBILE | order_date=2026-12-14 | order_status=SHIPPED | delivery_status=DISPATCHED | total_amount=5600.0
+12_orders_pending_delivery,14,order_id=ORD-WEB-WEB1038 | source_system=WEBSITE | order_date=2026-12-15 | order_status=PLACED | delivery_status=PENDING | total_amount=2200.0
+12_orders_pending_delivery,15,order_id=ORD-MOB-MOB2035 | source_system=MOBILE | order_date=2026-12-17 | order_status=CONFIRMED | delivery_status=PENDING | total_amount=1650.0
+12_orders_pending_delivery,16,order_id=ORD-WEB-WEB1041 | source_system=WEBSITE | order_date=2026-12-21 | order_status=SHIPPED | delivery_status=IN_TRANSIT | total_amount=4200.0
+12_orders_pending_delivery,17,order_id=ORD-MOB-MOB2037 | source_system=MOBILE | order_date=2026-12-21 | order_status=DELIVERED | delivery_status=IN_TRANSIT | total_amount=5000.0
+12_orders_pending_delivery,18,order_id=ORD-WEB-WEB1042 | source_system=WEBSITE | order_date=2026-12-22 | order_status=CONFIRMED | delivery_status=NO_RECORD | total_amount=1650.0
+13_delivered_vs_returned,1,order_status=DELIVERED | order_count=54 | total_amount=185321.0
+13_delivered_vs_returned,2,order_status=RETURNED | order_count=4 | total_amount=12395.0
+14_city_customer_summary,1,city=Bengaluru | customer_count=3
+14_city_customer_summary,2,city=Delhi | customer_count=3
+14_city_customer_summary,3,city=Mumbai | customer_count=3
+14_city_customer_summary,4,city=Ahmedabad | customer_count=2
+14_city_customer_summary,5,city=Chennai | customer_count=2
+14_city_customer_summary,6,city=Hyderabad | customer_count=2
+14_city_customer_summary,7,city=Jaipur | customer_count=2
+14_city_customer_summary,8,city=Kolkata | customer_count=2
+14_city_customer_summary,9,city=Pune | customer_count=2
+14_city_customer_summary,10,city=Kochi | customer_count=1
+14_city_customer_summary,11,city=Lucknow | customer_count=1
+14_city_customer_summary,12,city=Unknown | customer_count=1
+15_city_sales_summary,1,city=Mumbai | order_count=13 | total_sales=45150.0
+15_city_sales_summary,2,city=Delhi | order_count=11 | total_sales=41541.0
+15_city_sales_summary,3,city=Bengaluru | order_count=11 | total_sales=39196.0
+15_city_sales_summary,4,city=Hyderabad | order_count=6 | total_sales=19748.0
+15_city_sales_summary,5,city=Chennai | order_count=7 | total_sales=17897.0
+15_city_sales_summary,6,city=Pune | order_count=5 | total_sales=15297.0
+15_city_sales_summary,7,city=Ahmedabad | order_count=5 | total_sales=15194.0
+15_city_sales_summary,8,city=Jaipur | order_count=4 | total_sales=14598.0
+15_city_sales_summary,9,city=Kolkata | order_count=5 | total_sales=12544.0
+15_city_sales_summary,10,city=Lucknow | order_count=2 | total_sales=8900.0
+15_city_sales_summary,11,city=Unknown | order_count=4 | total_sales=8196.0
+15_city_sales_summary,12,city=Kochi | order_count=2 | total_sales=4750.0
+16_low_stock_high_sales,1,product_id=PROD104 | product_name=Portable Bluetooth Speaker | category=Electronics | stock_quantity=4 | units_sold=6 | total_revenue=19200.0
+16_low_stock_high_sales,2,product_id=PROD110 | product_name=Running Sports Shoes | category=Footwear | stock_quantity=5 | units_sold=9 | total_revenue=31500.0
+16_low_stock_high_sales,3,product_id=PROD102 | product_name=Smart Fitness Watch | category=Electronics | stock_quantity=5 | units_sold=6 | total_revenue=25200.0
+16_low_stock_high_sales,4,product_id=PROD101 | product_name=Wireless Bluetooth Headphones | category=Electronics | stock_quantity=6 | units_sold=12 | total_revenue=30000.0
+16_low_stock_high_sales,5,product_id=PROD115 | product_name=Electric Kettle 1.5L | category=Home & Kitchen | stock_quantity=6 | units_sold=9 | total_revenue=14850.0
+16_low_stock_high_sales,6,product_id=PROD108 | product_name=Activewear Running Jacket | category=Apparel | stock_quantity=7 | units_sold=7 | total_revenue=19600.0
+16_low_stock_high_sales,7,product_id=PROD119 | product_name=Laptop Travel Backpack | category=Accessories | stock_quantity=8 | units_sold=8 | total_revenue=16800.0
+17_repeat_customers,1,customer_id=CUST001 | customer_name=Aarav Sharma | city=Bengaluru | order_count=6 | channels_used=2 | total_spent=24500.0
+17_repeat_customers,2,customer_id=CUST003 | customer_name=Rohan Verma | city=Delhi | order_count=5 | channels_used=2 | total_spent=20798.0
+17_repeat_customers,3,customer_id=CUST008 | customer_name=Sneha Reddy | city=Hyderabad | order_count=5 | channels_used=2 | total_spent=17250.0
+17_repeat_customers,4,customer_id=CUST004 | customer_name=Ananya Iyer | city=Chennai | order_count=5 | channels_used=2 | total_spent=13900.0
+17_repeat_customers,5,customer_id=CUST002 | customer_name=Diya Patel | city=Mumbai | order_count=5 | channels_used=2 | total_spent=13800.0
+17_repeat_customers,6,customer_id=CUST010 | customer_name=Meera Joshi | city=Mumbai | order_count=4 | channels_used=2 | total_spent=16100.0
+17_repeat_customers,7,customer_id=CUST021 | customer_name=Tanvi Kapoor | city=Mumbai | order_count=4 | channels_used=2 | total_spent=15250.0
+17_repeat_customers,8,customer_id=CUST013 | customer_name=Rahul Gupta | city=Delhi | order_count=4 | channels_used=2 | total_spent=13847.0
+17_repeat_customers,9,customer_id=CUST006 | customer_name=Priya Nair | city=Bengaluru | order_count=4 | channels_used=2 | total_spent=13697.0
+17_repeat_customers,10,customer_id=CUST007 | customer_name=Vikram Rao | city=Pune | order_count=3 | channels_used=2 | total_spent=12799.0
+17_repeat_customers,11,customer_id=CUST018 | customer_name=Pooja Agarwal | city=Ahmedabad | order_count=3 | channels_used=2 | total_spent=10700.0
+17_repeat_customers,12,customer_id=CUST015 | customer_name=Aditya Bose | city=Kolkata | order_count=3 | channels_used=2 | total_spent=8196.0
+17_repeat_customers,13,customer_id=CUST011 | customer_name=Siddharth Kulkarni | city=Pune | order_count=3 | channels_used=2 | total_spent=7898.0
+17_repeat_customers,14,customer_id=CUST024 | customer_name=Devansh Mishra | city=Lucknow | order_count=2 | channels_used=2 | total_spent=8900.0
+17_repeat_customers,15,customer_id=CUST023 | customer_name=Ritu Bansal | city=Jaipur | order_count=2 | channels_used=2 | total_spent=8400.0
+17_repeat_customers,16,customer_id=CUST014 | customer_name=Neha Deshmukh | city=Unknown | order_count=2 | channels_used=2 | total_spent=7500.0
+17_repeat_customers,17,customer_id=CUST017 | customer_name=Karan Malhotra | city=Delhi | order_count=2 | channels_used=2 | total_spent=6896.0
+17_repeat_customers,18,customer_id=CUST009 | customer_name=Arjun Singh | city=Jaipur | order_count=2 | channels_used=2 | total_spent=6198.0
+17_repeat_customers,19,customer_id=CUST005 | customer_name=Kabir Mehta | city=Hyderabad | order_count=2 | channels_used=2 | total_spent=4998.0
+17_repeat_customers,20,customer_id=CUST012 | customer_name=Kavya Menon | city=Kochi | order_count=2 | channels_used=2 | total_spent=4750.0
+17_repeat_customers,21,customer_id=CUST020 | customer_name=Nikhil Joshi | city=Ahmedabad | order_count=2 | channels_used=2 | total_spent=4494.0
+17_repeat_customers,22,customer_id=CUST016 | customer_name=Ishita Chatterjee | city=Kolkata | order_count=2 | channels_used=2 | total_spent=4348.0
+17_repeat_customers,23,customer_id=CUST022 | customer_name=Harshvardhan Rao | city=Bengaluru | order_count=2 | channels_used=2 | total_spent=4199.0
+17_repeat_customers,24,customer_id=CUST019 | customer_name=Priya Nair | city=Chennai | order_count=2 | channels_used=2 | total_spent=3997.0
+18_payment_amount_mismatches,1,order_id=ORD-WEB-WEB1010 | source_system=WEBSITE | order_date=2026-07-24 | calculated_order_amount=5000.0 | payment_amount=4500.0 | difference=500.0 | payment_status=SUCCESS
+18_payment_amount_mismatches,2,order_id=ORD-MOB-MOB2012 | source_system=MOBILE | order_date=2026-08-26 | calculated_order_amount=7000.0 | payment_amount=6500.0 | difference=500.0 | payment_status=SUCCESS
+18_payment_amount_mismatches,3,order_id=ORD-WEB-WEB1031 | source_system=WEBSITE | order_date=2026-11-21 | calculated_order_amount=5600.0 | payment_amount=5200.0 | difference=400.0 | payment_status=SUCCESS
