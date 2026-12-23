@@ -1,0 +1,49 @@
+==============================================================================
+SHOPSPHERE - ACCEPTANCE TESTING REPORT
+==============================================================================
+Executed At : 2026-12-23 21:37:37
+Total Tests : 7
+Passed      : 7
+Failed      : 0
+Errors      : 0
+Overall     : PASSED
+
+DETAILED RESULTS
+------------------------------------------------------------------------------
+[PASS] test_01_customer_matching (2.48 ms)
+       Test 1: Consolidate same customer across platforms without merging distinct people.
+[PASS] test_02_product_mapping (0.87 ms)
+       Test 2: PROD101 and ITEM501 map to the same central product record.
+[PASS] test_03_duplicate_orders_prevention (172.8 ms)
+       Test 3: Repeated ETL runs must not insert duplicate orders.
+[PASS] test_04_payment_mismatch_detection (177.91 ms)
+       Test 4: Order amount INR 5,000 vs payment INR 4,500 reports exact INR 500 discrepancy.
+[PASS] test_05_missing_delivery_record (156.24 ms)
+       Test 5: Identify paid order with no delivery record.
+[PASS] test_06_cancelled_order_with_success_payment (178.49 ms)
+       Test 6: Identify cancelled order whose payment status is SUCCESS.
+[PASS] test_07_incremental_data_loading (214.35 ms)
+       Test 7: Process only new or changed records; skip unchanged historical records.
+------------------------------------------------------------------------------
+RAW UNITTEST OUTPUT:
+test_01_customer_matching (test_acceptance.TestShopSphereAcceptance.test_01_customer_matching)
+Test 1: Consolidate same customer across platforms without merging distinct people. ... ok
+test_02_product_mapping (test_acceptance.TestShopSphereAcceptance.test_02_product_mapping)
+Test 2: PROD101 and ITEM501 map to the same central product record. ... ok
+test_03_duplicate_orders_prevention (test_acceptance.TestShopSphereAcceptance.test_03_duplicate_orders_prevention)
+Test 3: Repeated ETL runs must not insert duplicate orders. ... ok
+test_04_payment_mismatch_detection (test_acceptance.TestShopSphereAcceptance.test_04_payment_mismatch_detection)
+Test 4: Order amount INR 5,000 vs payment INR 4,500 reports exact INR 500 discrepancy. ... ok
+test_05_missing_delivery_record (test_acceptance.TestShopSphereAcceptance.test_05_missing_delivery_record)
+Test 5: Identify paid order with no delivery record. ... ok
+test_06_cancelled_order_with_success_payment (test_acceptance.TestShopSphereAcceptance.test_06_cancelled_order_with_success_payment)
+Test 6: Identify cancelled order whose payment status is SUCCESS. ... ok
+test_07_incremental_data_loading (test_acceptance.TestShopSphereAcceptance.test_07_incremental_data_loading)
+Test 7: Process only new or changed records; skip unchanged historical records. ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.903s
+
+OK
+
+==============================================================================

@@ -1,0 +1,1 @@
+"""ShopSphere acceptance test package."""

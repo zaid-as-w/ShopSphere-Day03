@@ -1,0 +1,8 @@
+test_name,description,status,duration_ms,detail
+test_01_customer_matching,Test 1: Consolidate same customer across platforms without merging distinct people.,PASS,2.48,Assertion passed
+test_02_product_mapping,Test 2: PROD101 and ITEM501 map to the same central product record.,PASS,0.87,Assertion passed
+test_03_duplicate_orders_prevention,Test 3: Repeated ETL runs must not insert duplicate orders.,PASS,172.8,Assertion passed
+test_04_payment_mismatch_detection,"Test 4: Order amount INR 5,000 vs payment INR 4,500 reports exact INR 500 discrepancy.",PASS,177.91,Assertion passed
+test_05_missing_delivery_record,Test 5: Identify paid order with no delivery record.,PASS,156.24,Assertion passed
+test_06_cancelled_order_with_success_payment,Test 6: Identify cancelled order whose payment status is SUCCESS.,PASS,178.49,Assertion passed
+test_07_incremental_data_loading,Test 7: Process only new or changed records; skip unchanged historical records.,PASS,214.35,Assertion passed
